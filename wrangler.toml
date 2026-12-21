@@ -1,0 +1,11 @@
+name = "railtrack"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Trains shown on the "all trains" live map when the RailRadar key is set (comma separated)
+FLEET_TRAINS = "12951,12952,12301,12302,22691,12423,12425,12627,12621,22436,22439,12002,12004,12009,12957,12309,12453,12617"
+# How often (seconds) each map train is refreshed from RailRadar. Lower = fresher but uses more quota.
+FLEET_TTL = "900"
+LIVE_TTL = "60"
+# Secret (add in Cloudflare, never in this file): RAILRADAR_KEY
